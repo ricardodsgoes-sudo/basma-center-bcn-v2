@@ -33,12 +33,6 @@ export const metadata: Metadata = {
     "Tratamientos personalizados de medicina estetica en Barcelona con resultados naturales y armoniosos.",
 };
 
-export function generateStaticParams() {
-  return locales.map((locale) => ({ locale }));
-}
-
-export const dynamicParams = false;
-
 export default async function LocaleLayout({
   children,
   params,
